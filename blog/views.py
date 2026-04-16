@@ -4,17 +4,17 @@ from .forms import BlogPostCreateForm,BlogPostUpdateForm
 from .models import BlogPost
 
 # Create your views here.
-class BlogListView(ListView):
+class BlogPostListView(ListView):
     model =BlogPost
     template_name = "main.html"
     context_object_name ="posts"
 
-class BlogPostDetaiView(DetailView):
+class BlogPostDetailView(DetailView):
     model = BlogPost
     template_name = "detail.html"
     context_object_name = "posts"
 
-class BlogCreateView(CreateView):
+class BlogPostCreateView(CreateView):
     model = BlogPost
     template_name = "create.html"
     form_class = BlogPostCreateForm
