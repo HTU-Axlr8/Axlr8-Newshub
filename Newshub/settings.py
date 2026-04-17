@@ -37,8 +37,14 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'blog'
+    'blog',
+    'tailwind',
+    'styles',
 ]
+
+TAILWIND_APP_NAME = "styles"
+
+
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
