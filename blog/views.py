@@ -7,6 +7,15 @@ from .forms import BlogPostCreateForm,BlogPostUpdateForm,BlogUserUpdateForm
 from .models import BlogPost
 
 # Create your views here.
+def passwordchange(request):
+    change_passkey = PasswordChangeForm()
+
+    if change_passkey.is_valid:
+        redirect("main.html")
+    else:
+        PasswordChangeForm()
+    return render(request,"user/passwordchange.html",{"form":change_passkey})
+
 class BlogPostListView(ListView):
     model =BlogPost
     template_name = "main.html"
