@@ -1,0 +1,26 @@
+{%#load static tailwind_tags #%}
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8"/>
+        <meta content="viewport" content="width=device-width initial-scale=1.0"/>
+        {%#tailwind_css#%}
+        <title>{% block title %}{% endblock %}|Axl8NewsHub</title>
+    </head>
+    <body>
+        <header>
+            <div>
+                <h2>Axlr8 NewsHub</h2>
+            </div>
+            <div>
+                <!-- some external links -->
+            </div>
+        </header>
+        <main>
+            {%block content%}{%endblock%}
+        </main>
+        <footer>
+            &copy; 2026 Axlr8-HTU;
+        </footer>
+    </body>
+</html>
